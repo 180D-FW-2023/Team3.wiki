@@ -1,19 +1,21 @@
 # **Introduction**
 
-Briefly introduce the concept of ADCs.
-Explain their significance in modern technology.
-Provide an overview of what the article will cover.
+_Briefly introduce the concept of ADCs._
+_Explain their significance in modern technology._
+_Provide an overview of what the article will cover._
+
+Analog-to-Digital Converters (ADCs) are electronic systems that convert analog, or continuously varying signals/inputs, to a digital, or discrete value signal representations. ADCs are widely used in communication systems, control and measurement systems, cameras, microphones, and virtually any device with a human sensory-based user interface. 
 
 # **Why We Need ADCs**
 
-Explain the importance of converting analog signals to digital in various applications.
-Discuss examples of where ADCs are used, such as audio recording, sensors, and communication systems.
+_Explain the importance of converting analog signals to digital in various applications._
+_Discuss examples of where ADCs are used, such as audio recording, sensors, and communication systems._
 
 # **How ADCs Work**
 
-Describe the basic working principle of ADCs.
-Explain the stages involved in the conversion process, such as sampling, quantization, and encoding.
-Mention different ADC architectures (e.g., successive approximation, delta-sigma, flash) briefly.
+_Describe the basic working principle of ADCs._
+_Explain the stages involved in the conversion process, such as sampling, quantization, and encoding._
+_Mention different ADC architectures (e.g., successive approximation, delta-sigma, flash) briefly._
 
 # **Limitations of ADCs**
 
